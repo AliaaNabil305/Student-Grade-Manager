@@ -5,7 +5,7 @@ public class Main {
 
     static Scanner input = new Scanner(System.in);
 
-    // Read a valid grade
+
     public static double readGrade(String subject) {
         double grade;
 
@@ -22,7 +22,7 @@ public class Main {
         return grade;
     }
 
-    // Check if ID already exists
+
     public static boolean isIdUsed(Student[] students, int id) {
 
         for (int i = 0; i < students.length; i++) {
@@ -34,7 +34,6 @@ public class Main {
         return false;
     }
 
-    // Find student by ID
     public static Student searchStudent(Student[] students, int id) {
 
         for (int i = 0; i < students.length; i++) {
@@ -46,7 +45,7 @@ public class Main {
         return null;
     }
 
-    // Display menu
+
     public static void displayMenu() {
         System.out.println("\n===== STUDENT GRADE MANAGER =====");
         System.out.println("1. Display All Students");
@@ -59,7 +58,7 @@ public class Main {
         System.out.print("Choose an option: ");
     }
 
-    // Option 1
+
     public static void displayAll(Student[] students) {
 
         System.out.println("Registered Students: " +
@@ -70,7 +69,7 @@ public class Main {
         }
     }
 
-    // Option 2
+
     public static void searchById(Student[] students) {
 
         System.out.print("Enter student ID: ");
@@ -85,7 +84,7 @@ public class Main {
         }
     }
 
-    // Option 3
+
     public static void updateGrades(Student[] students) {
 
         System.out.print("Enter student ID: ");
@@ -109,7 +108,7 @@ public class Main {
         System.out.println("Grades updated successfully.");
     }
 
-    // Option 4
+
     public static void highestAverage(Student[] students) {
 
         Student highest = students[0];
@@ -125,7 +124,7 @@ public class Main {
         highest.displayInfo();
     }
 
-    // Option 5
+
     public static void displayPassed(Student[] students) {
 
         boolean found = false;
@@ -143,7 +142,7 @@ public class Main {
         }
     }
 
-    // Option 6
+
     public static void passFailTotals(Student[] students) {
 
         int passed = 0;
@@ -166,7 +165,6 @@ public class Main {
 
         int numberOfStudents;
 
-        // Get number of students
         do {
             System.out.print("Enter number of students: ");
             numberOfStudents = input.nextInt();
@@ -179,7 +177,7 @@ public class Main {
 
         Student[] students = new Student[numberOfStudents];
 
-        // Create students
+
         for (int i = 0; i < students.length; i++) {
 
             System.out.println("\nStudent " + (i + 1));
@@ -207,7 +205,7 @@ public class Main {
             students[i] = new Student(id, name, math, science);
         }
 
-        // Main menu
+
         int choice;
 
         do {
@@ -250,6 +248,5 @@ public class Main {
 
         } while (choice != 0);
 
-        input.close();
     }
 }
