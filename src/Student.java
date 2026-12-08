@@ -8,12 +8,12 @@ public class Student {
 
     private static int studentCount = 0;
 
-    // Constructor 1
+
     public Student(int id, String name) {
         this(id, name, 0.0, 0.0);
     }
 
-    // Constructor 2
+
     public Student(int id, String name, double mathGrade, double scienceGrade) {
         this.id = id;
         this.name = name;
@@ -24,7 +24,7 @@ public class Student {
         studentCount++;
     }
 
-    // Getters
+
     public int getId() {
         return id;
     }
@@ -45,7 +45,7 @@ public class Student {
         return studentCount;
     }
 
-    // Setters with validation
+
     public void setMathGrade(double mathGrade) {
         if (mathGrade >= 0 && mathGrade <= 100) {
             this.mathGrade = mathGrade;
@@ -62,12 +62,12 @@ public class Student {
         }
     }
 
-    // Calculate average
+
     public double getAverage() {
         return (mathGrade + scienceGrade) / 2;
     }
 
-    // Get status
+
     public String getStatus() {
         if (getAverage() >= 60) {
             return "Pass";
@@ -76,7 +76,7 @@ public class Student {
         }
     }
 
-    // Display student information
+
     public void displayInfo() {
         System.out.println("--------------------------");
         System.out.println("ID: " + id);
